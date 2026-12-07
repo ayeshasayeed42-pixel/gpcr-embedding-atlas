@@ -1,9 +1,0 @@
-features,model,macro_F1,F1_sd,balanced_acc
-ESM-2 (esm2_t12_35M_UR50D),kNN (k=5),0.926,0.013,0.916
-ESM-2 (esm2_t12_35M_UR50D),Logistic regression,0.982,0.004,0.982
-Dipeptide composition (400-d),kNN (k=5),0.271,0.016,0.332
-Dipeptide composition (400-d),Logistic regression,0.903,0.003,0.895
-Amino-acid composition (20-d),kNN (k=5),0.721,0.025,0.68
-Amino-acid composition (20-d),Logistic regression,0.672,0.023,0.774
-Length only,kNN (k=5),0.452,0.02,0.444
-Length only,Logistic regression,0.403,0.007,0.607
