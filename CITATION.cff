@@ -1,9 +1,0 @@
-cff-version: 1.2.0
-message: "If you use this work, please cite it."
-title: "Do protein language model embeddings separate human GPCRs by class and pharmacology?"
-authors:
-  - family-names: Sayeed
-    given-names: Ayesha
-version: 1.0.0
-date-released: 2026-12-07
-license: MIT
